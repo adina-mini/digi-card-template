@@ -1,51 +1,50 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Wedding Invitation | Fatima Hafeez &amp; Rao Sharjeel</title>
-  <meta name="description" content="Fatima Hafeez &amp; Rao Sharjeel warmly invite you to celebrate with them as their union begins on 7 November 2026.">
+  <title>Wedding Invitation | Dr Usama &amp; Dr Maryam </title>
+  <meta name="description"
+    content="Dr Usama  &amp; Dr Maryam  warmly invite you to their Walima on Sunday, 27 December 2026.">
 
-  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel+Decorative:wght@700&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel+Decorative:wght@700&family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
 
-  <!-- Lucide Icons CDN -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
-  <!-- Preload Hero Opening Artwork for Instant Seamless Reveal -->
   <link rel="preload" as="image" href="assets/couple-golden-intro.jpg">
 
-  <!-- Tailwind Configuration for Custom Palette -->
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
             wine: {
-              950: '#150305',
-              900: '#26060A',
-              800: '#420B13',
-              700: '#5F111D',
-              600: '#7E1727',
+              950: '#0C140E',
+              900: '#1C261D',
+              800: '#2e2619',
+              700: '#221b10',
+              600: '#17120a',
             },
             champagne: {
-              100: '#FAF6EE',
-              200: '#F5E8BA',
-              300: '#ECD88C',
-              400: '#E0C25E',
+              100: '#FAF7F0',
+              200: '#FFF2C2',
+              300: '#F5E8BA',
+              400: '#F5E8BA',
               500: '#D4AF37',
-              600: '#B59124',
+              600: '#A98018',
             },
             parchment: {
-              50: '#FDFBF7',
-              100: '#FAF5EF',
-              200: '#F3EADF',
-              300: '#E7D8C4',
+              50: '#FAF7F0',
+              100: '#FAF7F0',
+              200: '#F5EFE3',
+              300: '#E7DFCF',
             }
           },
           fontFamily: {
@@ -63,20 +62,26 @@
   </script>
 
   <style>
-    /* Custom Scrollbar */
     ::-webkit-scrollbar {
       width: 6px;
     }
+
     ::-webkit-scrollbar-track {
-      background: #150305;
+      background: #0C140E;
     }
+
     ::-webkit-scrollbar-thumb {
       background: #D4AF37;
       border-radius: 3px;
     }
 
-    /* Metallic Foil Shimmer */
-    .gold-foil-text, .foil-gold {
+    ::selection {
+      background: #4A5D43;
+      color: #FAF5EF;
+    }
+
+    .gold-foil-text,
+    .foil-gold {
       background: linear-gradient(135deg, #F5E8BA 0%, #D4AF37 35%, #FFF2C2 50%, #A98018 75%, #F5E8BA 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
@@ -85,12 +90,11 @@
     }
 
     @keyframes foilShimmer {
-      to { background-position: 200% center; }
+      to {
+        background-position: 200% center;
+      }
     }
 
-    /* ========================================================================= */
-    /* HERO INTRO: LUXURY GOLDEN WEDDING COUPLE OPENING                          */
-    /* ========================================================================= */
     #intro-gate {
       position: fixed;
       inset: 0;
@@ -113,7 +117,6 @@
       pointer-events: none;
     }
 
-    /* Central Stage: Keeps couple perfectly centered & completely still on desktop and mobile like a logo */
     .intro-circle-stage {
       position: relative;
       display: flex;
@@ -125,7 +128,6 @@
       max-height: 180px;
     }
 
-    /* Provided golden couple: completely still, unchanged artwork, centered and proportional */
     .intro-couple-still {
       width: 100%;
       height: 100%;
@@ -135,48 +137,42 @@
       -webkit-user-drag: none;
       pointer-events: none;
       display: block;
-      /* Soft blended perimeter so image edge melts into burgundy stage seamlessly */
-      mask-image: radial-gradient(circle at 50% 50%, black 65%, rgba(0,0,0,0.9) 82%, transparent 98%);
-      -webkit-mask-image: radial-gradient(circle at 50% 50%, black 65%, rgba(0,0,0,0.9) 82%, transparent 98%);
+      mask-image: radial-gradient(circle at 50% 50%, black 65%, rgba(0, 0, 0, 0.9) 82%, transparent 98%);
+      -webkit-mask-image: radial-gradient(circle at 50% 50%, black 65%, rgba(0, 0, 0, 0.9) 82%, transparent 98%);
     }
 
-    /* Elegant Circular SVG Overlay */
     .intro-ring-svg {
       position: absolute;
       inset: -4px;
       width: calc(100% + 8px);
       height: calc(100% + 8px);
       pointer-events: none;
-      transform: rotate(-90deg); /* Starts drawing from 12 o'clock / top */
+      transform: rotate(-90deg);
       transform-origin: 50% 50%;
     }
 
-    /* Subtle muted background track guide */
     .intro-ring-track {
       fill: none;
       stroke: rgba(212, 175, 55, 0.12);
       stroke-width: 1.5;
     }
 
-    /* Thin elegant progress/loading stroke */
     .intro-ring-stroke {
       fill: none;
       stroke: url(#introGoldGrad);
       stroke-width: 2.2;
       stroke-linecap: round;
       stroke-dasharray: 100;
-      stroke-dashoffset: 100; /* Starts at 0% */
+      stroke-dashoffset: 100;
       filter: drop-shadow(0 0 6px rgba(212, 175, 55, 0.75)) drop-shadow(0 0 14px rgba(212, 175, 55, 0.35));
       transition: stroke-dashoffset 2.2s cubic-bezier(0.4, 0.0, 0.2, 1);
       will-change: stroke-dashoffset;
     }
 
-    /* When active, the stroke smoothly draws around from 0% to 100% */
     .intro-active .intro-ring-stroke {
       stroke-dashoffset: 0;
     }
 
-    /* Main invitation card seamless fade-in underneath */
     #invitation-card {
       opacity: 0;
       transition: opacity 1.2s cubic-bezier(0.25, 1, 0.5, 1);
@@ -187,11 +183,11 @@
       opacity: 1;
     }
 
-    /* Preload protection / Reduced Motion */
     @media (prefers-reduced-motion: reduce) {
       #intro-gate {
         transition: opacity 0.4s ease !important;
       }
+
       .intro-ring-stroke {
         transition: stroke-dashoffset 0.4s ease !important;
       }
@@ -199,37 +195,27 @@
   </style>
 </head>
 
-<body class="bg-wine-950 text-gray-800 antialiased font-sans min-h-screen selection:bg-champagne-500 selection:text-wine-950 overflow-x-hidden relative">
+<body
+  class="bg-wine-950 text-wine-900 antialiased font-sans min-h-screen selection:bg-champagne-500 selection:text-wine-950 overflow-x-hidden relative">
 
-
-
-  <!-- Ambient Golden Dust Particles -->
   <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden hidden sm:block opacity-35">
-    <div class="sparkle" style="width: 6px; height: 6px; left: 10%; animation-duration: 16s; animation-delay: 0s;"></div>
-    <div class="sparkle" style="width: 8px; height: 8px; left: 28%; animation-duration: 20s; animation-delay: 3s;"></div>
-    <div class="sparkle" style="width: 5px; height: 5px; left: 52%; animation-duration: 14s; animation-delay: 6s;"></div>
-    <div class="sparkle" style="width: 7px; height: 7px; left: 75%; animation-duration: 18s; animation-delay: 2s;"></div>
-    <div class="sparkle" style="width: 9px; height: 9px; left: 90%; animation-duration: 22s; animation-delay: 5s;"></div>
+    <div class="sparkle" style="width: 6px; height: 6px; left: 10%; animation-duration: 16s; animation-delay: 0s;">
+    </div>
+    <div class="sparkle" style="width: 8px; height: 8px; left: 28%; animation-duration: 20s; animation-delay: 3s;">
+    </div>
+    <div class="sparkle" style="width: 5px; height: 5px; left: 52%; animation-duration: 14s; animation-delay: 6s;">
+    </div>
+    <div class="sparkle" style="width: 7px; height: 7px; left: 75%; animation-duration: 18s; animation-delay: 2s;">
+    </div>
+    <div class="sparkle" style="width: 9px; height: 9px; left: 90%; animation-duration: 22s; animation-delay: 5s;">
+    </div>
   </div>
 
-
-  <!-- ========================================================================= -->
-  <!-- HERO INTRO: LUXURY GOLDEN WEDDING COUPLE OPENING                          -->
-  <!-- ========================================================================= -->
+  <!-- INTRO -->
   <div id="intro-gate" aria-label="Wedding Invitation Opening" role="region">
-    
     <div class="intro-circle-stage">
-      <!-- Golden Couple Illustration (centered, completely still, unchanged artwork) -->
-      <img 
-        id="intro-couple-image" 
-        src="assets/couple-golden-intro.jpg" 
-        alt="Fatima &amp; Sharjeel Wedding Couple" 
-        class="intro-couple-still"
-        fetchpriority="high"
-        decoding="sync"
-      >
-
-      <!-- Elegant Circular Loading Stroke Ring -->
+      <img id="intro-couple-image" src="assets/couple-golden-intro.jpg" alt="Dr Usama  &amp; Dr Maryam "
+        class="intro-couple-still" fetchpriority="high" decoding="sync">
       <svg class="intro-ring-svg" viewBox="0 0 200 200" aria-hidden="true">
         <defs>
           <linearGradient id="introGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -239,627 +225,448 @@
             <stop offset="100%" stop-color="#A98018" />
           </linearGradient>
         </defs>
-        <!-- Very faint guide track -->
-        <circle 
-          class="intro-ring-track" 
-          cx="100" 
-          cy="100" 
-          r="94" 
-        />
-        <!-- Animated stroke drawing from 0% to 100% -->
-        <circle 
-          id="intro-ring-stroke" 
-          class="intro-ring-stroke" 
-          cx="100" 
-          cy="100" 
-          r="94" 
-          pathLength="100"
-        />
+        <circle class="intro-ring-track" cx="100" cy="100" r="94" />
+        <circle id="intro-ring-stroke" class="intro-ring-stroke" cx="100" cy="100" r="94" pathLength="100" />
       </svg>
     </div>
-
   </div>
 
-
-
-
-
-  <!-- ========================================================================= -->
-  <!-- MAIN INVITATION CARD (MOBILE FIRST VIEWPORT: MAX 440PX CENTERED)          -->
-  <!-- ========================================================================= -->
+  <!-- MAIN CARD -->
   <main class="relative z-10 w-full min-h-screen py-0 sm:py-12 flex justify-center items-start">
-    
-    <div id="invitation-card" class="w-full sm:max-w-[440px] bg-parchment-100 text-wine-950 sm:rounded-[36px] shadow-[0_25px_70px_rgba(0,0,0,0.8)] border-0 sm:border sm:border-champagne-500/50 overflow-hidden relative transition-all duration-1000">
 
-      <!-- Golden Regal Arch Frame Perimeter Lines -->
-      <div class="absolute inset-2 sm:inset-3 border border-champagne-500/65 shadow-[0_0_12px_rgba(212,175,55,0.18)] rounded-t-[170px] rounded-b-[28px] pointer-events-none z-10"></div>
-      <div class="absolute inset-3.5 sm:inset-4.5 border border-wine-800/35 rounded-t-[162px] rounded-b-[24px] pointer-events-none z-10"></div>
+    <div id="invitation-card"
+      class="w-full sm:max-w-[440px] bg-parchment-100 text-wine-900 sm:rounded-[36px] shadow-[0_25px_70px_rgba(0,0,0,0.8)] border-0 sm:border sm:border-champagne-500/50 overflow-hidden relative transition-all duration-1000">
 
-      <!-- ===================================================================== -->
-      <!-- PAGE 1: SPIRITUAL DEDICATION (BISMILLAH & SURAH AR-RUM 30:21)         -->
-      <!-- Dedicated full-screen first page so only Bismillah & Ayat are visible -->
-      <!-- ===================================================================== -->
-      <section class="relative min-h-[96dvh] sm:min-h-[760px] flex flex-col justify-between items-center pt-8 pb-6 px-6 sm:px-8 text-center bg-gradient-to-b from-[#FAF5EF] via-[#FAF5EF] to-[#FAF5EF] overflow-hidden">
-        
-        <!-- Ornate Top Header Filigree -->
+      <div
+        class="absolute inset-2 sm:inset-3 border border-champagne-500/65 shadow-[0_0_12px_rgba(212,175,55,0.18)] rounded-t-[170px] rounded-b-[28px] pointer-events-none z-10">
+      </div>
+      <div
+        class="absolute inset-3.5 sm:inset-4.5 border border-wine-800/35 rounded-t-[162px] rounded-b-[24px] pointer-events-none z-10">
+      </div>
+
+      <!-- PAGE 1: BISMILLAH & VERSE -->
+      <section
+        class="relative min-h-[96dvh] sm:min-h-[760px] flex flex-col justify-between items-center pt-8 pb-6 px-6 sm:px-8 text-center bg-[#FAF5EF] overflow-hidden">
+
         <div class="flex items-center justify-center pt-2">
           <svg class="w-36 h-7 text-champagne-500 opacity-90" viewBox="0 0 160 30" fill="currentColor">
-            <path d="M80,3 C65,3 55,18 40,18 C28,18 20,8 10,15 C5,18 2,25 0,28 C10,25 22,23 35,23 C50,23 60,10 80,10 C100,10 110,23 125,23 C138,23 150,25 160,28 C158,25 155,18 150,15 C140,8 132,18 120,18 C105,18 95,3 80,3 Z" opacity="0.85"></path>
+            <path
+              d="M80,3 C65,3 55,18 40,18 C28,18 20,8 10,15 C5,18 2,25 0,28 C10,25 22,23 35,23 C50,23 60,10 80,10 C100,10 110,23 125,23 C138,23 150,25 160,28 C158,25 155,18 150,15 C140,8 132,18 120,18 C105,18 95,3 80,3 Z"
+              opacity="0.85"></path>
           </svg>
         </div>
 
-        <!-- Center Container: Bismillah & Quranic Verse (Surah Ar-Rum 30:21) -->
         <div class="my-auto py-2 w-full flex flex-col items-center">
-          
-          <!-- Bismillah Calligraphy (Refined, Non-Bold, Elegantly Centered) -->
           <div class="mb-4 text-center">
             <p class="font-amiri text-base sm:text-lg text-wine-900/90 font-normal tracking-wide select-none">
               بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
             </p>
           </div>
 
-          <!-- Quranic Verse (Surah Ar-Rum 30:21) Card -->
-          <div class="max-w-xs sm:max-w-sm mx-auto p-5 sm:p-6 rounded-2xl bg-gradient-to-b from-[#FAF2E6] to-[#F5EAD9] border border-champagne-500/50 shadow-sm relative">
-            <!-- Star Badge Icon -->
+          <div
+            class="max-w-xs sm:max-w-sm mx-auto p-5 sm:p-6 rounded-2xl bg-gradient-to-b from-[#FAF7F0] to-[#F5EFE3] border border-champagne-500/50 shadow-sm relative">
             <div class="flex items-center justify-center -mt-7 mb-2">
-              <span class="w-7 h-7 rounded-full bg-champagne-500 text-wine-950 flex items-center justify-center border-2 border-[#FAF5EF] shadow-sm">
+              <span
+                class="w-7 h-7 rounded-full bg-champagne-500 text-wine-950 flex items-center justify-center border-2 border-[#FAF5EF] shadow-sm">
                 <i data-lucide="sparkle" class="w-3.5 h-3.5 fill-current"></i>
               </span>
             </div>
-            <!-- Arabic Verse Text -->
             <p class="font-amiri text-base sm:text-lg text-wine-950 font-bold leading-relaxed mb-3" dir="rtl">
-              وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ
+              وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم
+              مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ
             </p>
             <div class="w-12 h-px bg-champagne-500/60 mx-auto my-3"></div>
-            <!-- User Requested Translation -->
             <blockquote class="font-cormorant italic text-xs sm:text-sm text-wine-900/90 leading-relaxed">
-              &ldquo;And among His signs is that He created for you spouses from among yourselves so that you may find tranquility in them, and He placed between you affection and mercy. Indeed in that are signs for a people who give thought.&rdquo;
+              &ldquo;And among His signs is that He created for you spouses from among yourselves so that you may find
+              tranquility in them, and He placed between you affection and mercy. Indeed in that are signs for a people
+              who give thought.&rdquo;
             </blockquote>
-            <span class="inline-block mt-2.5 font-cinzel text-[10px] tracking-[0.2em] uppercase text-champagne-600 font-bold">
+            <span
+              class="inline-block mt-2.5 font-cinzel text-[10px] tracking-[0.2em] uppercase text-champagne-600 font-bold">
               (Surah Ar-Rum (30:21))
             </span>
           </div>
-
         </div>
 
-        <!-- Elegant Scroll Down Indicator to Enter Invitation -->
         <div class="pb-2 flex flex-col items-center justify-center opacity-75 hover:opacity-100 transition-opacity">
-          <span class="text-[9px] font-cinzel tracking-[0.28em] uppercase text-champagne-700/80 mb-1.5 font-medium">Scroll to View Invitation ♡</span>
+          <span class="text-[9px] font-cinzel tracking-[0.28em] uppercase text-champagne-600 mb-1.5 font-medium">Scroll
+            to View Invitation ♡</span>
           <div class="w-5 h-8 rounded-full border border-champagne-500/80 flex items-start justify-center p-1">
             <span class="w-1 h-2 bg-champagne-600 rounded-full animate-bounce"></span>
           </div>
         </div>
-
       </section>
 
-      <!-- Floral Divider -->
       <div class="flex items-center justify-center px-8 my-2">
         <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
         <i data-lucide="flower-2" class="w-5 h-5 text-champagne-600 mx-2"></i>
         <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
       </div>
 
-      <!-- ===================================================================== -->
-      <!-- SECTION 1: HERO / MAIN INVITATION HEADER (BRIDE & GROOM CELEBRATION)  -->
-      <!-- ===================================================================== -->
-      <header class="relative pt-8 pb-8 px-6 sm:px-8 text-center bg-gradient-to-b from-[#FAF5EF] via-[#FAF5EF] to-[#FAF5EF] overflow-hidden">
-        
-        <!-- Monogram Crest: Royal Burgundy Velvet & Gold Medallion -->
-        <div class="w-16 h-16 mx-auto mb-3 rounded-full border-2 border-champagne-500 flex items-center justify-center bg-gradient-to-br from-wine-900 via-wine-800 to-wine-950 shadow-[0_4px_16px_rgba(66,11,19,0.35)] ring-2 ring-champagne-500/40">
-          <span class="font-cinzelDeco text-lg tracking-widest text-champagne-300 gold-foil-text font-bold drop-shadow-[0_1px_4px_rgba(212,175,55,0.5)]">F &amp; S</span>
+      <!-- HERO -->
+      <header class="relative pt-8 pb-8 px-6 sm:px-8 text-center bg-[#FAF5EF] overflow-hidden">
+
+        <div
+          class="w-16 h-16 mx-auto mb-3 rounded-full border-2 border-champagne-500 flex items-center justify-center bg-gradient-to-br from-wine-800 via-wine-700 to-wine-950 shadow-[0_4px_16px_rgba(46,38,25,0.35)] ring-2 ring-champagne-500/40">
+          <span
+            class="font-cinzelDeco text-lg tracking-widest text-champagne-300 gold-foil-text font-bold drop-shadow-[0_1px_4px_rgba(212,175,55,0.5)]">U
+            &amp; M</span>
         </div>
 
-        <!-- Subheading -->
-        <p class="font-cinzel text-[11px] sm:text-xs tracking-[0.3em] uppercase text-champagne-700 mb-1.5 font-semibold">
+        <p
+          class="font-cinzel text-[11px] sm:text-xs tracking-[0.3em] uppercase text-champagne-600 mb-1.5 font-semibold">
           Together With Their Families
         </p>
 
         <p class="font-cormorant italic text-sm text-wine-900/80 mb-3">
-          cordially invite you to celebrate the joyous wedding union of
+          cordially invite you to celebrate the joyous Walima of
         </p>
 
-        <!-- COUPLE NAMES: Fatima Hafeez & Rao Sharjeel -->
         <div class="my-3">
-          <!-- BRIDE_NAME: Fatima Hafeez -->
-          <h1 class="font-script text-5xl sm:text-6xl text-wine-900 leading-tight drop-shadow-sm">
-            Fatima Hafeez
-          </h1>
+          <h1 class="font-script text-5xl sm:text-6xl text-wine-900 leading-tight drop-shadow-sm">Dr Usama </h1>
           <div class="flex items-center justify-center gap-3 my-1.5">
             <span class="h-0.5 w-12 bg-gradient-to-r from-transparent via-champagne-400 to-champagne-500"></span>
             <span class="font-cormorant italic text-2xl text-champagne-600 font-bold">&amp;</span>
             <span class="h-0.5 w-12 bg-gradient-to-l from-transparent via-champagne-400 to-champagne-500"></span>
           </div>
-          <!-- GROOM_NAME: Rao Sharjeel -->
-          <h1 class="font-script text-5xl sm:text-6xl text-wine-900 leading-tight drop-shadow-sm">
-            Rao Sharjeel
-          </h1>
+          <h1 class="font-script text-5xl sm:text-6xl text-wine-900 leading-tight drop-shadow-sm">Dr Maryam </h1>
         </div>
 
-        <!-- COUPLE IMAGE IN THE VERY BEGINNING (Hero Section) -->
-        <div class="relative w-64 sm:w-72 mx-auto my-6 rounded-t-full rounded-b-2xl border-2 border-champagne-500/50 p-2 shadow-lg bg-gradient-to-b from-champagne-100/70 via-white to-champagne-100/40">
-          <div class="w-full aspect-[4/5] rounded-t-full rounded-b-xl overflow-hidden relative shadow-inner bg-[#F5EADF]">
-            <img 
-              src="assets/couple-hero.jpg" 
-              alt="Rao Sharjeel &amp; Fatima Hafeez" 
+        <div
+          class="relative w-64 sm:w-72 mx-auto my-6 rounded-t-full rounded-b-2xl border-2 border-champagne-500/50 p-2 shadow-lg bg-gradient-to-b from-champagne-100/70 via-white to-champagne-100/40">
+          <div
+            class="w-full aspect-[4/5] rounded-t-full rounded-b-xl overflow-hidden relative shadow-inner bg-[#F5EADF]">
+            <img src="assets/couple-main.png" alt="Dr Usama  &amp; Dr Maryam "
               class="w-full h-full object-cover object-center filter saturate-[1.05] contrast-[1.02] transition-transform duration-700 hover:scale-105"
-              loading="eager"
-            />
-            <!-- Subtle Vignette Frame -->
-            <div class="absolute inset-0 rounded-t-full rounded-b-xl ring-1 ring-inset ring-champagne-500/30 pointer-events-none"></div>
+              loading="eager" />
+            <div
+              class="absolute inset-0 rounded-t-full rounded-b-xl ring-1 ring-inset ring-champagne-500/30 pointer-events-none">
+            </div>
           </div>
-          <!-- Caption Tag -->
           <div class="mt-2 text-center">
-            <span class="font-cinzel text-[10px] tracking-[0.25em] text-wine-900/80 uppercase font-semibold">
-              Together in Eternal Grace
-            </span>
+            <span class="font-cinzel text-[10px] tracking-[0.25em] text-wine-900/80 uppercase font-semibold">Together in
+              Eternal Grace</span>
           </div>
         </div>
 
-        <!-- EVENT DATE & CITY SUMMARY: Royal Burgundy & Gold Ribbon Banner -->
         <div class="mt-4 flex flex-col items-center">
-          <div class="inline-block px-5 py-2 rounded-full bg-gradient-to-r from-wine-950 via-wine-900 to-wine-950 border border-champagne-500/60 shadow-[0_4px_14px_rgba(40,6,10,0.35)]">
+          <div
+            class="inline-block px-5 py-2 rounded-full bg-gradient-to-r from-wine-950 via-wine-900 to-wine-950 border border-champagne-500/60 shadow-[0_4px_14px_rgba(12,9,5,0.35)]">
             <p class="font-cinzel text-xs sm:text-sm tracking-[0.25em] font-bold text-champagne-200 uppercase">
-              Saturday &bull; November 7, 2026
+              Sunday &bull; 27 December 2026
             </p>
           </div>
           <p class="font-cormorant italic text-sm text-wine-900/90 font-medium mt-2">
-            Twelve O'Clock in the Afternoon &bull; Bahawalpur, Pakistan
+            7:00 PM &bull; Bahawalpur, Pakistan
           </p>
         </div>
 
-        <!-- Animated Gentle Scroll Down Prompt -->
         <div class="mt-6 flex flex-col items-center justify-center opacity-70 hover:opacity-100 transition-opacity">
-          <span class="text-[9px] font-cinzel tracking-[0.25em] uppercase text-wine-900/70 mb-1">Scroll to Explore</span>
+          <span class="text-[9px] font-cinzel tracking-[0.25em] uppercase text-wine-900/70 mb-1">Scroll to
+            Explore</span>
           <div class="w-4 h-7 rounded-full border border-champagne-500 flex items-start justify-center p-1">
             <span class="w-1 h-2 bg-champagne-600 rounded-full animate-bounce"></span>
           </div>
         </div>
       </header>
 
-
-      <!-- Floral Divider -->
       <div class="flex items-center justify-center px-8 my-2">
         <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
         <i data-lucide="sparkles" class="w-4 h-4 text-champagne-600 mx-2"></i>
         <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
       </div>
 
-
-      <!-- ===================================================================== -->
-      <!-- SECTION 2: SAVE THE DATE & LIVE COUNTDOWN (RIGHT AFTER MAIN DATE)     -->
-      <!-- ===================================================================== -->
-      <section class="py-8 px-6 sm:px-8 text-center bg-gradient-to-b from-[#FAF5EF] via-[#FAF5EE] to-[#FAF5EF] relative">
-        
+      <!-- COUNTDOWN -->
+      <section class="py-8 px-6 sm:px-8 text-center bg-[#FAF5EF] relative">
         <div class="max-w-xs mx-auto mb-6">
-          <span class="text-champagne-600 font-cinzel text-[11px] tracking-widest uppercase block mb-1 font-semibold">
-            Save The Date
-          </span>
+          <span
+            class="text-champagne-600 font-cinzel text-[11px] tracking-widest uppercase block mb-1 font-semibold">Save
+            The Date</span>
           <h2 class="font-serif text-2xl sm:text-3xl text-wine-900 font-bold">Counting Down</h2>
           <div class="w-12 h-0.5 bg-champagne-500 mx-auto mt-2 mb-2"></div>
-          <p class="font-sans text-xs text-wine-800/75 leading-relaxed">
-            Every passing moment brings us closer to our sacred vows. We eagerly anticipate your gracious company and prayers.
+          <p class="font-sans text-xs text-wine-900/75 leading-relaxed">
+            Every passing moment brings us closer to this blessed occasion. We eagerly anticipate your gracious company
+            and prayers.
           </p>
         </div>
 
-        <!-- Live Countdown Luxury Cards -->
-        <div class="bg-gradient-to-b from-[#FAF5EE] to-[#F3E5AB]/25 p-5 rounded-2xl border border-champagne-500/45 shadow-sm">
-          <h3 class="font-cinzel text-xs tracking-[0.2em] uppercase text-wine-900/85 mb-4 font-semibold flex items-center justify-center gap-2">
+        <div
+          class="bg-gradient-to-b from-[#FAF7F0] to-[#F3E5AB]/25 p-5 rounded-2xl border border-champagne-500/45 shadow-sm">
+          <h3
+            class="font-cinzel text-xs tracking-[0.2em] uppercase text-wine-900/85 mb-4 font-semibold flex items-center justify-center gap-2">
             <i data-lucide="hourglass" class="w-3.5 h-3.5 text-champagne-600"></i>
-            Counting Down To 7 November 2026
+            Counting Down To 27 December 2026
           </h3>
 
-          <!-- Timer Grid -->
           <div class="grid grid-cols-4 gap-2 text-center" id="countdown-timer">
-            
-            <!-- Days Box -->
-            <div class="bg-white/85 backdrop-blur-sm border border-champagne-500/40 rounded-xl py-3 px-1 shadow-sm flex flex-col items-center">
-              <span id="countdown-days" class="font-serif text-2xl sm:text-3xl font-bold text-wine-900 tracking-tight">00</span>
-              <span class="font-cinzel text-[9px] tracking-widest uppercase text-wine-800/70 mt-1">Days</span>
+            <div
+              class="bg-white/85 backdrop-blur-sm border border-champagne-500/40 rounded-xl py-3 px-1 shadow-sm flex flex-col items-center">
+              <span id="countdown-days"
+                class="font-serif text-2xl sm:text-3xl font-bold text-wine-900 tracking-tight">00</span>
+              <span class="font-cinzel text-[9px] tracking-widest uppercase text-wine-900/70 mt-1">Days</span>
             </div>
-
-            <!-- Hours Box -->
-            <div class="bg-white/85 backdrop-blur-sm border border-champagne-500/40 rounded-xl py-3 px-1 shadow-sm flex flex-col items-center">
-              <span id="countdown-hours" class="font-serif text-2xl sm:text-3xl font-bold text-wine-900 tracking-tight">00</span>
-              <span class="font-cinzel text-[9px] tracking-widest uppercase text-wine-800/70 mt-1">Hours</span>
+            <div
+              class="bg-white/85 backdrop-blur-sm border border-champagne-500/40 rounded-xl py-3 px-1 shadow-sm flex flex-col items-center">
+              <span id="countdown-hours"
+                class="font-serif text-2xl sm:text-3xl font-bold text-wine-900 tracking-tight">00</span>
+              <span class="font-cinzel text-[9px] tracking-widest uppercase text-wine-900/70 mt-1">Hours</span>
             </div>
-
-            <!-- Minutes Box -->
-            <div class="bg-white/85 backdrop-blur-sm border border-champagne-500/40 rounded-xl py-3 px-1 shadow-sm flex flex-col items-center">
-              <span id="countdown-minutes" class="font-serif text-2xl sm:text-3xl font-bold text-wine-900 tracking-tight">00</span>
-              <span class="font-cinzel text-[9px] tracking-widest uppercase text-wine-800/70 mt-1">Mins</span>
+            <div
+              class="bg-white/85 backdrop-blur-sm border border-champagne-500/40 rounded-xl py-3 px-1 shadow-sm flex flex-col items-center">
+              <span id="countdown-minutes"
+                class="font-serif text-2xl sm:text-3xl font-bold text-wine-900 tracking-tight">00</span>
+              <span class="font-cinzel text-[9px] tracking-widest uppercase text-wine-900/70 mt-1">Mins</span>
             </div>
-
-            <!-- Seconds Box -->
-            <div class="bg-white/85 backdrop-blur-sm border border-champagne-500/40 rounded-xl py-3 px-1 shadow-sm flex flex-col items-center">
-              <span id="countdown-seconds" class="font-serif text-2xl sm:text-3xl font-bold text-champagne-600 tracking-tight">00</span>
-              <span class="font-cinzel text-[9px] tracking-widest uppercase text-wine-800/70 mt-1">Secs</span>
+            <div
+              class="bg-white/85 backdrop-blur-sm border border-champagne-500/40 rounded-xl py-3 px-1 shadow-sm flex flex-col items-center">
+              <span id="countdown-seconds"
+                class="font-serif text-2xl sm:text-3xl font-bold text-champagne-600 tracking-tight">00</span>
+              <span class="font-cinzel text-[9px] tracking-widest uppercase text-wine-900/70 mt-1">Secs</span>
             </div>
-
           </div>
 
-          <!-- Add to Calendar Action Button -->
           <div class="mt-4 pt-3 border-t border-champagne-400/25 text-center">
-            <button id="add-calendar-btn" class="inline-flex items-center gap-2 text-xs font-cinzel tracking-wider text-wine-800 hover:text-wine-950 transition-colors uppercase font-medium">
+            <button id="add-calendar-btn"
+              class="inline-flex items-center gap-2 text-xs font-cinzel tracking-wider text-wine-900 hover:text-wine-950 transition-colors uppercase font-medium">
               <i data-lucide="calendar-plus" class="w-3.5 h-3.5 text-champagne-600"></i>
-              Add 7 Nov 2026 to Calendar
+              Add 27 Dec 2026 to Calendar
             </button>
           </div>
         </div>
-
       </section>
 
-
-      <!-- Floral Divider -->
       <div class="flex items-center justify-center px-8 my-2">
         <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
         <i data-lucide="clock" class="w-4 h-4 text-champagne-600 mx-2"></i>
         <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
       </div>
 
-
-      <!-- ===================================================================== -->
-      <!-- SECTION 3: SCHEDULE OF EVENTS (VERTICAL TIMELINE ITINERARY)          -->
-      <!-- ===================================================================== -->
+      <!-- SCHEDULE: WALIMA ONLY -->
       <section class="py-8 px-6 sm:px-8">
-        
-        <!-- Section Header -->
         <div class="text-center mb-8">
           <span class="text-champagne-600 font-cinzel text-xs tracking-widest uppercase block mb-1">Itinerary</span>
           <h2 class="font-serif text-2xl sm:text-3xl text-wine-900 font-bold">Schedule of Events</h2>
           <div class="w-12 h-0.5 bg-champagne-500 mx-auto mt-2 mb-3"></div>
-          <p class="font-cormorant italic text-sm sm:text-base text-wine-900/80 max-w-xs mx-auto">
-            &ldquo;We warmly invite you to join us as each sacred milestone of our joyous day unfolds.&rdquo;
-          </p>
         </div>
 
-        <!-- Vertical Timeline Tree -->
-        <div class="relative pl-6 sm:pl-8 space-y-8 before:absolute before:left-3 before:top-2 before:bottom-2 before:w-0.5 before:bg-gradient-to-b before:from-champagne-400 before:via-champagne-500 before:to-champagne-300">
-          
-          <!-- Event 1: Guest Arrival -->
+        <div class="relative pl-6 sm:pl-8">
           <div class="relative group">
-            <div class="absolute -left-6 sm:-left-8 top-1 w-6 h-6 rounded-full bg-wine-800 border-2 border-champagne-400 flex items-center justify-center text-champagne-200 shadow-sm group-hover:scale-110 transition-transform">
-              <i data-lucide="users" class="w-3 h-3"></i>
-            </div>
-            <div class="bg-white/90 p-4 rounded-xl border border-champagne-400/30 shadow-sm hover:border-champagne-500 transition-colors">
-              <div class="flex items-center justify-between gap-2 mb-1">
-                <span class="font-cinzel text-xs font-bold text-champagne-600 tracking-wider">12:00 PM</span>
-                <span class="text-[9px] font-sans px-2 py-0.5 bg-champagne-100 text-wine-800 rounded-full font-medium">Reception</span>
-              </div>
-              <h3 class="font-serif text-lg font-semibold text-wine-900">Guest Arrival</h3>
-              <p class="font-sans text-xs text-wine-900/70 mt-1 leading-relaxed">
-                Welcome refreshments, traditional hospitality, and gathering of our cherished family &amp; guests.
-              </p>
-            </div>
-          </div>
-
-          <!-- Event 2: Barat Arrival -->
-          <div class="relative group">
-            <div class="absolute -left-6 sm:-left-8 top-1 w-6 h-6 rounded-full bg-wine-800 border-2 border-champagne-400 flex items-center justify-center text-champagne-200 shadow-sm group-hover:scale-110 transition-transform">
-              <i data-lucide="sparkles" class="w-3 h-3"></i>
-            </div>
-            <div class="bg-white/90 p-4 rounded-xl border border-champagne-400/30 shadow-sm hover:border-champagne-500 transition-colors">
-              <div class="flex items-center justify-between gap-2 mb-1">
-                <span class="font-cinzel text-xs font-bold text-champagne-600 tracking-wider">12:30 PM</span>
-                <span class="text-[9px] font-sans px-2 py-0.5 bg-champagne-100 text-wine-800 rounded-full font-medium">Grand Entrance</span>
-              </div>
-              <h3 class="font-serif text-lg font-semibold text-wine-900">Barat Arrival</h3>
-              <p class="font-sans text-xs text-wine-900/70 mt-1 leading-relaxed">
-                Grand welcoming of the groom Rao Sharjeel &amp; his family with traditional flower garlands and warmth.
-              </p>
-            </div>
-          </div>
-
-          <!-- Event 3: Nikah / Sacred Ceremony -->
-          <div class="relative group">
-            <div class="absolute -left-6 sm:-left-8 top-1 w-6 h-6 rounded-full bg-champagne-500 border-2 border-wine-900 flex items-center justify-center text-wine-950 shadow-sm group-hover:scale-110 transition-transform">
-              <i data-lucide="heart" class="w-3 h-3 fill-current"></i>
-            </div>
-            <div class="bg-white/90 p-4 rounded-xl border border-champagne-500/50 shadow-md ring-1 ring-champagne-500/20">
-              <div class="flex items-center justify-between gap-2 mb-1">
-                <span class="font-cinzel text-xs font-bold text-champagne-600 tracking-wider">1:00 PM</span>
-                <span class="text-[9px] font-sans px-2 py-0.5 bg-wine-800 text-champagne-200 rounded-full font-medium">Main Stage</span>
-              </div>
-              <h3 class="font-serif text-lg font-semibold text-wine-900">Nikah &bull; The Sacred Ceremony</h3>
-              <p class="font-sans text-xs text-wine-900/70 mt-1 leading-relaxed">
-                The sacred solemnization of marriage vows, Quranic recitation, and prayers for Fatima &amp; Sharjeel.
-              </p>
-            </div>
-          </div>
-
-          <!-- Event 4: Lunch / Wedding Feast -->
-          <div class="relative group">
-            <div class="absolute -left-6 sm:-left-8 top-1 w-6 h-6 rounded-full bg-wine-800 border-2 border-champagne-400 flex items-center justify-center text-champagne-200 shadow-sm group-hover:scale-110 transition-transform">
+            <div
+              class="absolute -left-6 sm:-left-8 top-1 w-6 h-6 rounded-full bg-champagne-500 border-2 border-wine-900 flex items-center justify-center text-wine-950 shadow-sm">
               <i data-lucide="utensils" class="w-3 h-3"></i>
             </div>
-            <div class="bg-white/90 p-4 rounded-xl border border-champagne-400/30 shadow-sm hover:border-champagne-500 transition-colors">
+            <div
+              class="bg-white/90 p-4 rounded-xl border border-champagne-500/50 shadow-md ring-1 ring-champagne-500/20">
               <div class="flex items-center justify-between gap-2 mb-1">
-                <span class="font-cinzel text-xs font-bold text-champagne-600 tracking-wider">1:30 PM</span>
-                <span class="text-[9px] font-sans px-2 py-0.5 bg-champagne-100 text-wine-800 rounded-full font-medium">Dining Hall</span>
+                <span class="font-cinzel text-xs font-bold text-champagne-600 tracking-wider">7:00 PM</span>
+                <span
+                  class="text-[9px] font-sans px-2 py-0.5 bg-wine-800 text-champagne-200 rounded-full font-medium">Walima</span>
               </div>
-              <h3 class="font-serif text-lg font-semibold text-wine-900">Royal Wedding Lunch</h3>
-              <p class="font-sans text-xs text-wine-900/70 mt-1 leading-relaxed">
-                A rich traditional luncheon feast, sweet delicacies, and celebratory family photography.
+              <h3 class="font-serif text-lg font-semibold text-wine-900">Walima Dinner</h3>
+              <p class="font-sans text-xs text-wine-900/75 mt-1 leading-relaxed">
+                Join us for an evening of celebration, dinner, and prayers as we welcome the newlyweds.
               </p>
             </div>
           </div>
-
-          <!-- Event 5: Rukhsati -->
-          <div class="relative group">
-            <div class="absolute -left-6 sm:-left-8 top-1 w-6 h-6 rounded-full bg-wine-800 border-2 border-champagne-400 flex items-center justify-center text-champagne-200 shadow-sm group-hover:scale-110 transition-transform">
-              <i data-lucide="sparkles" class="w-3 h-3"></i>
-            </div>
-            <div class="bg-white/90 p-4 rounded-xl border border-champagne-400/30 shadow-sm hover:border-champagne-500 transition-colors">
-              <div class="flex items-center justify-between gap-2 mb-1">
-                <span class="font-cinzel text-xs font-bold text-champagne-600 tracking-wider">4:00 PM</span>
-                <span class="text-[9px] font-sans px-2 py-0.5 bg-champagne-100 text-wine-800 rounded-full font-medium">Grand Pavilion</span>
-              </div>
-              <h3 class="font-serif text-lg font-semibold text-wine-900">Rukhsati &bull; Farewell</h3>
-              <p class="font-sans text-xs text-wine-900/70 mt-1 leading-relaxed">
-                An emotional farewell, heartfelt prayers, and sending off the bride with eternal love and blessings.
-              </p>
-            </div>
-          </div>
-
         </div>
-
       </section>
 
-
-      <!-- Floral Divider -->
       <div class="flex items-center justify-center px-8 my-2">
         <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
         <i data-lucide="map-pin" class="w-4 h-4 text-champagne-600 mx-2"></i>
         <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
       </div>
 
-
-      <!-- ===================================================================== -->
-      <!-- SECTION 4: DESTINATION & VENUE DETAILS                                -->
-      <!-- ===================================================================== -->
+      <!-- VENUE -->
       <section class="py-8 px-6 sm:px-8 text-center bg-parchment-50">
-        
         <div class="mb-6">
           <span class="text-champagne-600 font-cinzel text-xs tracking-widest uppercase block mb-1">Destination</span>
           <h2 class="font-serif text-2xl sm:text-3xl text-wine-900 font-bold">Venue &amp; Location</h2>
           <div class="w-12 h-0.5 bg-champagne-500 mx-auto mt-2"></div>
         </div>
 
-        <!-- Venue Card -->
         <div class="bg-white rounded-2xl border border-champagne-500/40 overflow-hidden shadow-md text-left">
-          
-          <!-- Real Venue Photo Banner -->
           <div class="relative h-52 sm:h-56 overflow-hidden bg-wine-950">
-            <img 
-              src="assets/venue-hall.png" 
-              alt="Rashid Banquet Hall Interior &amp; Stage" 
+            <img src="assets/venue.jpg" alt="Sir Sadiq Banquet Hall"
               class="w-full h-full object-cover object-center filter saturate-[1.05] contrast-[1.02] transition-transform duration-700 hover:scale-105"
-              loading="lazy"
-            />
-            <!-- Gradient Overlay for Readable Typography -->
+              loading="lazy" />
             <div class="absolute inset-0 bg-gradient-to-t from-wine-950 via-wine-950/40 to-transparent"></div>
-
-            <!-- Venue Badge & Title -->
             <div class="absolute bottom-3 left-4 right-4 z-10">
-              <span class="inline-block bg-champagne-500/95 text-wine-950 font-cinzel text-[10px] uppercase font-bold tracking-widest px-2.5 py-0.5 rounded-full mb-1 shadow-sm">
-                Luxury Wedding Venue
+              <span
+                class="inline-block bg-champagne-500/95 text-wine-950 font-cinzel text-[10px] uppercase font-bold tracking-widest px-2.5 py-0.5 rounded-full mb-1 shadow-sm">
+                Wedding Venue
               </span>
-              <h3 class="font-serif text-2xl text-champagne-100 font-bold drop-shadow-md">Rashid Banquet Hall</h3>
+              <h3 class="font-serif text-2xl text-champagne-100 font-bold drop-shadow-md">Sir Sadiq Banquet Hall</h3>
             </div>
           </div>
 
-          <!-- Venue Address & Details -->
           <div class="p-5">
             <div class="flex items-start gap-3 mb-3">
               <i data-lucide="map-pin" class="w-5 h-5 text-champagne-600 flex-shrink-0 mt-0.5"></i>
               <div>
-                <p class="font-sans font-semibold text-wine-900 text-sm">Ahmadpur Bypass, Sharifabad Chowk</p>
-                <p class="font-sans text-xs text-wine-900/70">Bahawalpur, Punjab, Pakistan &bull; 63100</p>
+                <p class="font-sans font-semibold text-wine-900 text-sm">Near Sadar Pulli</p>
+                <p class="font-sans text-xs text-wine-900/70">Bahawalpur, Punjab, Pakistan</p>
               </div>
             </div>
 
-            <div class="flex items-start gap-3 mb-4">
-              <i data-lucide="car" class="w-5 h-5 text-champagne-600 flex-shrink-0 mt-0.5"></i>
-              <p class="font-sans text-xs text-wine-900/70">
-                Spacious dedicated parking &amp; valet assistance available for all respected guests upon arrival.
-              </p>
-            </div>
-
-            <!-- Embedded Google Map Preview for Bahawalpur Location -->
-            <div class="relative w-full h-40 rounded-xl overflow-hidden border border-champagne-400/40 shadow-inner mb-4">
-              <iframe 
-                title="Rashid Banquet Hall Location Map" 
+            <div
+              class="relative w-full h-40 rounded-xl overflow-hidden border border-champagne-400/40 shadow-inner mb-4">
+              <iframe title="Sir Sadiq Banquet Hall Location Map"
                 class="w-full h-full border-0 filter contrast-[0.95] opacity-90"
-                src="https://maps.google.com/maps?q=Ahmadpur+bypass+sharifabad+chowk+Bahawalpur+Pakistan&t=&z=15&ie=UTF8&iwloc=&output=embed" 
-                allowfullscreen="" 
-                loading="lazy" 
-                referrerpolicy="no-referrer-when-downgrade">
-              </iframe>
-              <div class="absolute top-2 right-2 bg-wine-950/80 backdrop-blur-sm text-champagne-200 text-[10px] font-cinzel px-2 py-0.5 rounded border border-champagne-500/40">
+                src="https://www.google.com/maps?q=Sir+Sadiq+Banquet+Hall+Bahawalpur&output=embed" allowfullscreen=""
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <div
+                class="absolute top-2 right-2 bg-wine-950/80 backdrop-blur-sm text-champagne-200 text-[10px] font-cinzel px-2 py-0.5 rounded border border-champagne-500/40">
                 Interactive Map
               </div>
             </div>
 
-            <!-- VENUE_MAP_URL Link Button -->
-            <a 
-              href="https://share.google/qAWNAkfhxSHhcPuim" 
-              target="_blank" 
-              rel="noopener noreferrer" 
-              class="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-wine-900 to-wine-800 hover:from-wine-800 hover:to-wine-700 text-champagne-200 font-cinzel text-xs font-semibold uppercase tracking-wider py-3 px-4 rounded-xl border border-champagne-500/40 shadow-sm transition-all duration-200 hover:shadow-md active:scale-[0.99]"
-            >
+            <a href="https://www.google.com/maps/place/Sir+Sadiq+Banquet+Hall/@29.3944028,71.6948653,17z/data=!3m1!4b1!4m6!3m5!1s0x393b91ec363a905d:0xd9e45f83fe60c1e2!8m2!3d29.3944028!4d71.6948653!16s%2Fg%2F11tfn9ncn1?entry=ttu"
+              target="_blank" rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-wine-900 to-wine-800 hover:from-wine-800 hover:to-wine-700 text-champagne-200 font-cinzel text-xs font-semibold uppercase tracking-wider py-3 px-4 rounded-xl border border-champagne-500/40 shadow-sm transition-all duration-200 hover:shadow-md active:scale-[0.99]">
               <i data-lucide="navigation" class="w-4 h-4 text-champagne-400"></i>
               Open in Google Maps
             </a>
           </div>
-
         </div>
-
       </section>
 
+      <div class="flex items-center justify-center px-8 my-2">
+        <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
+        <i data-lucide="phone" class="w-4 h-4 text-champagne-600 mx-2"></i>
+        <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
+      </div>
 
-      <!-- Floral Divider -->
+      <!-- CONTACTS -->
+      <section class="py-8 px-6 sm:px-8 text-center bg-[#FAF5EF]">
+        <div class="mb-6">
+          <span class="text-champagne-600 font-cinzel text-xs tracking-widest uppercase block mb-1">Coordination</span>
+          <h2 class="font-serif text-2xl sm:text-3xl text-wine-900 font-bold">Direct Inquiries</h2>
+          <div class="w-12 h-0.5 bg-champagne-500 mx-auto mt-2"></div>
+        </div>
+
+        <div class="bg-white/90 p-4 rounded-xl border border-champagne-400/40 shadow-sm mb-4">
+          <p class="font-cinzel text-[11px] tracking-widest uppercase text-wine-900/80 mb-1 font-semibold">Contact 1</p>
+          <p class="font-serif text-lg text-wine-900 font-semibold mb-3">0336 672 3772</p>
+          <div class="flex items-center justify-center gap-3">
+            <a href="https://wa.me/923366723772" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#25D366] text-white font-cinzel text-xs font-semibold uppercase tracking-wider shadow-sm">
+              <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
+            </a>
+            <a href="tel:+923366723772"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-wine-800 text-champagne-200 font-cinzel text-xs font-semibold uppercase tracking-wider shadow-sm">
+              <i data-lucide="phone" class="w-4 h-4"></i> Call
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-white/90 p-4 rounded-xl border border-champagne-400/40 shadow-sm">
+          <p class="font-cinzel text-[11px] tracking-widest uppercase text-wine-900/80 mb-1 font-semibold">Contact 2</p>
+          <p class="font-serif text-lg text-wine-900 font-semibold mb-3">0300 968 6939</p>
+          <div class="flex items-center justify-center gap-3">
+            <a href="https://wa.me/923009686939" target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#25D366] text-white font-cinzel text-xs font-semibold uppercase tracking-wider shadow-sm">
+              <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
+            </a>
+            <a href="tel:+923009686939"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-wine-800 text-champagne-200 font-cinzel text-xs font-semibold uppercase tracking-wider shadow-sm">
+              <i data-lucide="phone" class="w-4 h-4"></i> Call
+            </a>
+          </div>
+        </div>
+      </section>
+
       <div class="flex items-center justify-center px-8 my-2">
         <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
         <i data-lucide="heart" class="w-4 h-4 text-champagne-600 mx-2 fill-current"></i>
         <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
       </div>
 
-
-      <!-- ===================================================================== -->
-      <!-- SECTION 5: THE CHERISHED FAMILIES & WEDDING PARTY (FAMILY STICKER)    -->
-      <!-- Honoring parents, siblings & loved ones before the closing blessings   -->
-      <!-- ===================================================================== -->
-      <section class="py-8 px-6 sm:px-8 text-center bg-gradient-to-b from-[#FAF5EF] via-[#FAF2E6] to-[#FAF5EF] relative overflow-hidden">
-        
-        <div class="max-w-xs sm:max-w-sm mx-auto mb-5">
-          <span class="text-champagne-600 font-cinzel text-[11px] tracking-widest uppercase block mb-1 font-semibold">
-            &mdash; The Loving Hosts &mdash;
-          </span>
-          <h2 class="font-serif text-2xl sm:text-3xl text-wine-900 font-bold">With Parental Blessings</h2>
-          <div class="w-12 h-0.5 bg-champagne-500 mx-auto mt-2 mb-3"></div>
-          
-          <p class="font-cormorant text-base sm:text-lg text-wine-900/90 leading-relaxed italic">
-            &ldquo;With the grace of Almighty Allah and the prayers of our respected parents and elders, two families unite in love, honor, and joy.&rdquo;
-          </p>
-          <p class="text-xs font-sans text-wine-800/75 leading-relaxed mt-2.5">
-            Surrounded by our beloved brothers, sisters, and the entire wedding party who make this blessed milestone complete.
-          </p>
-        </div>
-
-        <!-- Die-Cut Floating Family Sticker Showcase -->
+      <!-- END GROUP PHOTO -->
+      <section
+        class="py-8 px-6 sm:px-8 text-center bg-gradient-to-b from-[#FAF5EF] via-[#FAF2E6] to-[#FAF5EF] relative overflow-hidden">
         <div class="relative w-full max-w-sm mx-auto group my-4">
-          <img 
-            src="assets/family-sticker.png" 
-            alt="Fatima Hafeez &amp; Rao Sharjeel Family &amp; Wedding Party" 
-            class="w-full h-auto object-contain mx-auto filter drop-shadow-[0_12px_24px_rgba(45,8,13,0.18)] drop-shadow-[0_2px_8px_rgba(212,175,55,0.22)] transition-all duration-500 group-hover:scale-[1.03] select-none pointer-events-auto"
-            loading="lazy"
-          />
+          <img src="assets/family-end.png" alt="Dr Usama  &amp; Dr Maryam"
+            class="w-full h-auto object-contain mx-auto filter drop-shadow-[0_12px_24px_rgba(28,38,29,0.18)] drop-shadow-[0_2px_8px_rgba(212,175,55,0.22)] transition-all duration-500 group-hover:scale-[1.03] select-none"
+            loading="lazy" />
         </div>
-
-        <!-- Family Compliments Badge -->
-        <div class="mt-4">
-          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-champagne-100/90 border border-champagne-400/50 text-[10px] font-cinzel tracking-wider uppercase text-wine-900 font-semibold shadow-sm">
-            <i data-lucide="sparkles" class="w-3 h-3 text-champagne-600"></i>
-            With Best Compliments from Family &amp; Friends
-          </span>
-        </div>
-
       </section>
 
-
-      <!-- Floral Divider -->
       <div class="flex items-center justify-center px-8 my-2">
         <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
         <i data-lucide="gift" class="w-4 h-4 text-champagne-600 mx-2"></i>
         <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
       </div>
 
-
-      <!-- ===================================================================== -->
-      <!-- SECTION 6: A HEARTFELT NOTE / YOUR PRESENCE IS OUR GIFT               -->
-      <!-- ===================================================================== -->
-      <section class="py-8 px-6 sm:px-8 text-center bg-gradient-to-b from-[#FAF5EF] via-[#FAF2E6] to-[#FAF5EF] relative overflow-hidden">
-        
+      <!-- HEARTFELT NOTE -->
+      <section
+        class="py-8 px-6 sm:px-8 text-center bg-gradient-to-b from-[#FAF5EF] via-[#FAF2E6] to-[#FAF5EF] relative overflow-hidden">
         <div class="max-w-md mx-auto relative">
-          <!-- Decorative glow accents -->
-          <div class="absolute -top-8 -left-8 w-24 h-24 bg-champagne-300/25 rounded-full blur-xl pointer-events-none"></div>
-          <div class="absolute -bottom-8 -right-8 w-24 h-24 bg-wine-500/10 rounded-full blur-xl pointer-events-none"></div>
-
-          <!-- Elegant Gift & Blessing Card -->
-          <div class="relative bg-white/90 backdrop-blur-sm p-6 sm:p-7 rounded-2xl border border-champagne-400/50 shadow-md shadow-champagne-950/5 text-center">
-            
-            <!-- Icon Badge -->
-            <div class="w-12 h-12 rounded-full bg-gradient-to-br from-champagne-100 to-champagne-200/80 border border-champagne-400/60 flex items-center justify-center text-champagne-700 mx-auto mb-3 shadow-inner">
-              <i data-lucide="gift" class="w-5 h-5 text-champagne-700 stroke-[1.75]"></i>
+          <div
+            class="relative bg-white/90 backdrop-blur-sm p-6 sm:p-7 rounded-2xl border border-champagne-400/50 shadow-md text-center">
+            <div
+              class="w-12 h-12 rounded-full bg-gradient-to-br from-champagne-100 to-champagne-200/80 border border-champagne-400/60 flex items-center justify-center text-champagne-600 mx-auto mb-3 shadow-inner">
+              <i data-lucide="gift" class="w-5 h-5 stroke-[1.75]"></i>
             </div>
-
-            <!-- Overline Tag -->
-            <span class="text-champagne-600 font-cinzel text-[11px] tracking-[0.25em] uppercase font-bold block mb-1.5">
-              With Sincere Gratitude
-            </span>
-
-            <!-- Main Heading -->
-            <h3 class="font-serif text-2xl sm:text-[26px] text-wine-900 font-bold leading-snug mb-2.5">
-              Your Presence Is Our Greatest Gift
-            </h3>
-
-            <div class="w-12 h-0.5 bg-gradient-to-r from-transparent via-champagne-500 to-transparent mx-auto mb-4"></div>
-
-            <!-- Heartfelt Message -->
+            <span
+              class="text-champagne-600 font-cinzel text-[11px] tracking-[0.25em] uppercase font-bold block mb-1.5">With
+              Sincere Gratitude</span>
+            <h3 class="font-serif text-2xl sm:text-[26px] text-wine-900 font-bold leading-snug mb-2.5">Your Presence Is
+              Our Greatest Gift</h3>
+            <div class="w-12 h-0.5 bg-gradient-to-r from-transparent via-champagne-500 to-transparent mx-auto mb-4">
+            </div>
             <p class="font-cormorant italic text-base sm:text-lg text-wine-950/85 leading-relaxed font-medium mb-3">
-              &ldquo;As we begin this blessed journey of companionship and love, having our beloved family and friends beside us is the greatest treasure we could ask for.&rdquo;
+              &ldquo;As we begin this blessed journey of companionship and love, having our beloved family and friends
+              beside us is the greatest treasure we could ask for.&rdquo;
             </p>
-
             <p class="font-sans text-xs sm:text-[13px] text-wine-900/75 leading-relaxed max-w-xs mx-auto">
-              Your gracious presence, joyous smiles, and sincere prayers are the only gifts we cherish as our new chapter begins.
+              Your gracious presence, joyous smiles, and sincere prayers are the only gifts we cherish as our new
+              chapter begins.
             </p>
-
-            <!-- Memory Tag Pill -->
-            <div class="mt-4 pt-3 border-t border-champagne-300/40 inline-flex items-center gap-1.5 text-champagne-700 text-[11px] font-cinzel tracking-wider font-semibold">
+            <div
+              class="mt-4 pt-3 border-t border-champagne-300/40 inline-flex items-center gap-1.5 text-champagne-600 text-[11px] font-cinzel tracking-wider font-semibold">
               <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
-              <span>#FATIMAANDSHARJEEL2026</span>
+              <span>#USAMAANDMARYAM2026</span>
             </div>
-
           </div>
         </div>
-
       </section>
 
-
-      <!-- Floral Divider -->
-      <div class="flex items-center justify-center px-8 my-2">
-        <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
-        <i data-lucide="heart" class="w-4 h-4 text-champagne-600 mx-2 fill-current"></i>
-        <span class="flex-grow h-px bg-gradient-to-r from-transparent via-champagne-400/40 to-transparent"></span>
-      </div>
-
-
-      <!-- ===================================================================== -->
-      <!-- SECTION 7: SACRED SUNNAH DUA, CLOSING GRATITUDE & SIGNATURE           -->
-      <!-- ===================================================================== -->
-      <footer class="pt-8 pb-14 px-6 sm:px-8 text-center bg-gradient-to-b from-[#FAF5EF] via-[#F5EADF] to-[#E9D9C5] relative">
-        
+      <!-- FOOTER -->
+      <footer
+        class="pt-8 pb-14 px-6 sm:px-8 text-center bg-gradient-to-b from-[#FAF5EF] via-[#F5EADF] to-[#E9D9C5] relative">
         <div class="max-w-xs mx-auto">
-          
           <div class="text-champagne-600 mb-3">
             <svg class="w-10 h-10 mx-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
-              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="#D4AF37" opacity="0.3"></path>
+              <path
+                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+                fill="#D4AF37" opacity="0.3"></path>
             </svg>
           </div>
 
-          <!-- Closing Note -->
-          <h2 class="font-serif text-2xl sm:text-3xl text-wine-900 font-bold mb-2">
-            We Eagerly Await You!
-          </h2>
+          <h2 class="font-serif text-2xl sm:text-3xl text-wine-900 font-bold mb-2">We Eagerly Await You!</h2>
 
-          <!-- Wedding Prayer / Sunnah Dua Card -->
           <div class="my-5 p-4 rounded-2xl bg-white/80 border border-champagne-500/45 shadow-sm relative text-center">
-            <span class="inline-flex items-center gap-1.5 font-cinzel text-[10px] tracking-[0.25em] uppercase text-champagne-600 font-semibold mb-2">
+            <span
+              class="inline-flex items-center gap-1.5 font-cinzel text-[10px] tracking-[0.25em] uppercase text-champagne-600 font-semibold mb-2">
               <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
               A Sacred Prayer For The Couple
             </span>
-            
-            <!-- Arabic Sunnah Dua -->
             <p class="font-amiri text-base sm:text-lg text-wine-950 font-bold leading-relaxed mb-2" dir="rtl">
               بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ
             </p>
-
             <div class="w-10 h-0.5 bg-champagne-500/50 mx-auto my-2"></div>
-
             <p class="font-cormorant italic text-sm sm:text-base text-wine-900/90 leading-relaxed font-medium">
-              &ldquo;May Allah bless this union, bind your hearts with lifelong affection and mercy, and make your home a sanctuary of peace, faith, and endless joy.&rdquo;
+              &ldquo;May Allah bless this union, bind your hearts with lifelong affection and mercy, and make your home
+              a sanctuary of peace, faith, and endless joy.&rdquo;
             </p>
           </div>
 
-          <p class="font-cormorant italic text-base text-wine-800/85 mb-3">
-            With love, prayers &amp; eternal gratitude,
+          <p class="font-cormorant italic text-base text-wine-900/85 mb-3">With love, prayers &amp; eternal gratitude,
           </p>
 
-          <!-- SIGNATURE: Fatima Hafeez & Rao Sharjeel -->
-          <p class="font-script text-4xl sm:text-5xl text-wine-900 mb-6 drop-shadow-sm">
-            Fatima &amp; Sharjeel
-          </p>
+          <p class="font-script text-4xl sm:text-5xl text-wine-900 mb-6 drop-shadow-sm">Dr Usama &amp; Dr Maryam</p>
 
-          <!-- Botanical Laurel Leaf Footer Vignette -->
           <div class="flex items-center justify-center gap-2 text-champagne-600 opacity-80 mb-6">
             <svg class="w-24 h-6" viewBox="0 0 100 20" fill="currentColor">
               <path d="M10,10 Q30,2 50,10 T90,10" stroke="currentColor" fill="none" stroke-width="1.5"></path>
@@ -869,129 +676,71 @@
             </svg>
           </div>
 
-          <!-- Footer Metadata -->
           <p class="text-[10px] font-cinzel tracking-[0.25em] text-wine-900/70 uppercase font-semibold">
-            #FATIMAANDSHARJEEL2026
-          </p>
-          <p class="text-[9px] font-sans text-wine-900/50 mt-1">
-            Made with love for family &amp; friends &bull; 7 November 2026
-          </p>
-
+            #USAMAANDMARYAM2026</p>
+          <p class="text-[9px] font-sans text-wine-900/50 mt-1">Made with love for family &amp; friends &bull; 27
+            December 2026</p>
         </div>
-
       </footer>
 
     </div>
-
   </main>
 
-
-  <!-- ========================================================================= -->
-  <!-- JAVASCRIPT: LOGIC, ANIMATIONS, AUDIO GATEWAY & COUNTDOWN TIMER            -->
-  <!-- ========================================================================= -->
   <script>
-    // =========================================================================
-    // CONFIGURABLE CONSTANTS (TAGGED UPPERCASE PLACEHOLDERS)
-    // =========================================================================
     const CONFIG = {
-      // EVENT_DATE_ISO: Target date 7 November 2026 at 12:00 PM
-      EVENT_DATE_ISO: "2026-11-07T12:00:00",
-      
-      // NAMES & DETAILS
-      BRIDE_NAME: "Fatima Hafeez",
-      GROOM_NAME: "Rao Sharjeel",
-      COUPLE_INITIALS: "F & S",
-      EVENT_DATE_DISPLAY: "Saturday, November 7, 2026",
-      VENUE_NAME: "Rashid Banquet Hall",
-      VENUE_ADDRESS: "Ahmadpur bypass sharifabad chowk, Bahawalpur, Pakistan, 63100",
-      VENUE_MAP_URL: "https://share.google/qAWNAkfhxSHhcPuim",
-      HASHTAG: "#FATIMAANDSHARJEEL2026"
+      EVENT_DATE_ISO: "2026-12-27T19:00:00",
+      GROOM_NAME: "Dr Usama ",
+      BRIDE_NAME: "Dr Maryam ",
+      VENUE_NAME: "Sir Sadiq Banquet Hall",
+      VENUE_ADDRESS: "Near Sadar Pulli, Bahawalpur, Punjab, Pakistan",
+      HASHTAG: "#USAMAANDMARYAM2026"
     };
 
-    // DOM Elements
     const introGate = document.getElementById('intro-gate');
     const introCoupleImage = document.getElementById('intro-couple-image');
-    const introRingStroke = document.getElementById('intro-ring-stroke');
     const addCalendarBtn = document.getElementById('add-calendar-btn');
-
     let introFinished = false;
 
-    // Initialize Lucide Icons
-    if (window.lucide) {
-      lucide.createIcons();
-    }
+    if (window.lucide) { lucide.createIcons(); }
 
-    // =========================================================================
-    // HERO INTRO: LUXURY GOLDEN WEDDING COUPLE OPENING SEQUENCE
-    // =========================================================================
-    // Clear any previous session flags so intro always displays on reload & fresh visits
-    try {
-      sessionStorage.removeItem('shadii_intro_seen');
-    } catch (e) {}
+    try { sessionStorage.removeItem('shadii_intro_seen'); } catch (e) { }
 
-    // Ensure page starts at the very top on every reload
-    if ('scrollRestoration' in history) {
-      history.scrollRestoration = 'manual';
-    }
+    if ('scrollRestoration' in history) { history.scrollRestoration = 'manual'; }
     window.scrollTo(0, 0);
 
     function finishIntro() {
       if (introFinished) return;
       introFinished = true;
-
-      // Smoothly fade wedding invitation into view underneath while intro fades out
       document.body.classList.add('intro-completed');
-      if (introGate) {
-        introGate.classList.add('intro-dismissed');
-      }
-
-      // Complete transition cleanup
-      setTimeout(() => {
-        if (introGate) {
-          introGate.style.display = 'none';
-        }
-      }, 1200);
+      if (introGate) { introGate.classList.add('intro-dismissed'); }
+      setTimeout(() => { if (introGate) { introGate.style.display = 'none'; } }, 1200);
     }
 
     function initHeroIntro() {
       if (!introGate) return;
-
-      // Image preload safeguard: ensure couple artwork is loaded before stroke draws
       const startIntroAnimation = () => {
         requestAnimationFrame(() => {
           setTimeout(() => {
             introGate.classList.add('intro-active');
-
-            // Ring drawing completes in 2.2s.
-            // Exactly once the circle reaches 100%, smoothly fade intro out & card in:
-            setTimeout(() => {
-              finishIntro();
-            }, 2250);
+            setTimeout(() => { finishIntro(); }, 2250);
           }, 80);
         });
       };
-
       if (introCoupleImage && !introCoupleImage.complete) {
         introCoupleImage.addEventListener('load', startIntroAnimation, { once: true });
         introCoupleImage.addEventListener('error', startIntroAnimation, { once: true });
       } else {
         startIntroAnimation();
       }
-
-      // Allow clicking or tapping anywhere to enter instantly
       introGate.addEventListener('click', () => finishIntro());
       introGate.addEventListener('touchend', () => finishIntro(), { passive: true });
     }
 
     initHeroIntro();
 
-    // =========================================================================
-    // C. LIVE COUNTDOWN TIMER (FOR 7 NOVEMBER 2026)
-    // =========================================================================
     function updateCountdown() {
       const targetDate = new Date(CONFIG.EVENT_DATE_ISO).getTime();
-      const now = new Date().getTime();
-      const difference = targetDate - now;
+      const difference = targetDate - new Date().getTime();
 
       const daysEl = document.getElementById('countdown-days');
       const hoursEl = document.getElementById('countdown-hours');
@@ -1020,23 +769,20 @@
     setInterval(updateCountdown, 1000);
     updateCountdown();
 
-
-
-    // =========================================================================
-    // ADD TO GOOGLE CALENDAR HELPER (FOR 7 NOV 2026)
-    // =========================================================================
     if (addCalendarBtn) {
       addCalendarBtn.addEventListener('click', () => {
-        const title = encodeURIComponent(`${CONFIG.BRIDE_NAME} & ${CONFIG.GROOM_NAME}'s Wedding`);
-        const details = encodeURIComponent(`We warmly invite you to celebrate the wedding union of ${CONFIG.BRIDE_NAME} & ${CONFIG.GROOM_NAME} at ${CONFIG.VENUE_NAME}.`);
+        const title = encodeURIComponent(`Walima of ${CONFIG.GROOM_NAME} & ${CONFIG.BRIDE_NAME}`);
+        const details = encodeURIComponent(`Join us for the Walima of ${CONFIG.GROOM_NAME} & ${CONFIG.BRIDE_NAME} at ${CONFIG.VENUE_NAME}.`);
         const location = encodeURIComponent(`${CONFIG.VENUE_NAME}, ${CONFIG.VENUE_ADDRESS}`);
-        const dates = "20261107T120000/20261107T163000";
-
+        const dates = "20261227T190000/20261227T190000";
         const googleCalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=${dates}&details=${details}&location=${location}`;
         window.open(googleCalUrl, '_blank');
       });
     }
+
+    if (window.lucide) { lucide.createIcons(); }
   </script>
 
 </body>
+
 </html>
